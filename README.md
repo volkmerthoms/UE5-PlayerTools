@@ -66,3 +66,7 @@ Schreib eine dritte Funktion, die die Figur an ihren Startpunkt zurücksetzt.
 - **Rotes Kreuz bei `/mcp`:** Server in Unreal starten, dann Claude Code beenden und neu starten.
 - **"No player found. Start Play In Editor first.":** Das Spiel läuft nicht. Drück zuerst **Play**.
 - **Das Spiel ruckelt beim Tippen:** In **Editor Preferences > Performance** den Haken bei **Use Less CPU when in Background** entfernen.
+
+## Lizenz
+
+[MIT](LICENSE): Du darfst den Code frei verwenden, solange der Lizenztext mit dem Namen dabei bleibt.
